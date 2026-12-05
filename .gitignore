@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+runs/
+0.0.0-karpathy/input.txt
